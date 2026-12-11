@@ -1,17 +1,17 @@
-## v0.2.3 — Factions et bibliothèque (candidat, import nécessaire)
+## v0.2.3 — Factions et bibliothèque (lot importé, validation BAC requise)
 
 - Défilement indépendant des deux colonnes de la bibliothèque ; validation dans Foundry requise.
 - Planches de référence non attribuables ; filtre dédié. Visuels uniques réservés à leur propre profil ; aucun tirage automatique.
 - Conseil : identité reconnue par `councilKey`, images existantes réutilisées depuis Faction Builder. Elys-9 et Elys-10 sont des références uniques dans la bibliothèque, sans association automatique à un Actor.
 - Lot Factions validé : 117 images WebP, 85 variantes génériques approuvées, 11 nouveaux visuels uniques (dont les huit PNJ de Longue Corde), 17 références artistiques, 4 images anonymes de Longue Corde à classer. Les neuf variantes existantes du Conseil sont référencées sans copie.
 - Les huit PNJ de Longue Corde conservent leurs rôles et les clés d'archétypes confirmées par le MJ dans les métadonnées. Leurs portraits ne participent pas aux tirages génériques. Les clés `unique-longue-corde-*` sont des profils visuels internes, non des archétypes du Builder ; pas de rattachement automatique à un Actor existant.
-- Le lot binaire doit être importé avant fusion/publication. La CI bloque la publication si les 117 images sont absentes. Aucune migration des images du monde.
+- Les 117 fichiers WebP du lot Factions sont intégrés au dépôt. La CI bloque la publication si le lot est incomplet. Aucune migration des images du monde.
 
 # H0D Visuels
 
 **Bibliothèque visuelle commune pour les modules Foundry VTT de la campagne JDR Horizon Zero Dawn.**
 
-> **Version installable : 0.2.2.** Bibliothèque illustrée, 54 images WebP intégrées au module. Les images ont été importées dans `assets/` et font partie du ZIP Foundry.
+> **Version 0.2.3.** Bibliothèque illustrée, 171 images WebP intégrées au module. Les images ont été importées dans `assets/` et font partie du ZIP Foundry.
 
 ## Lot Machines — 0.2.2
 
