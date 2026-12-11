@@ -28,6 +28,7 @@ test("le module expose l'API attendue par Faction Builder sans retoucher les Act
  for(const m of ["getChoices","pickForBuilder","visualUrl","manageVariants","openPicker"])
   assert.equal(typeof api[m],"function",m);
  assert.equal(api.getStatus().ready,true);
+ assert.equal(api.getStatus().version,JSON.parse(readFileSync(new URL("../module.json",import.meta.url))).version);
  assert.equal(api.getStatus().variants,reference.entries.reduce((n,e)=>n+e.variants.length,0));
  assert.equal(api.getStatus().assets,gallery.assets.length);
  assert.equal(api.getChoices("machine","watcher").length,1);
