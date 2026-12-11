@@ -1,3 +1,11 @@
+## v0.2.3 — Factions et bibliothèque (candidat, import nécessaire)
+
+- Défilement indépendant des deux colonnes de la bibliothèque ; validation dans Foundry requise.
+- Planches de référence non attribuables ; filtre dédié. Visuels uniques réservés à leur propre profil ; aucun tirage automatique.
+- Conseil : identité reconnue par `councilKey`, images existantes réutilisées depuis Faction Builder. Elys-9 et Elys-10 sont des références uniques dans la bibliothèque, sans association automatique à un Actor.
+- Lot Factions validé : 117 images WebP, 85 variantes génériques approuvées, 3 nouveaux visuels uniques, 17 références artistiques, 12 images de Longue Corde à classer. Les neuf variantes existantes du Conseil sont référencées sans copie.
+- Le lot binaire doit être importé avant fusion/publication. La CI bloque la publication si les 117 images sont absentes. Aucune migration des images du monde.
+
 # H0D Visuels
 
 **Bibliothèque visuelle commune pour les modules Foundry VTT de la campagne JDR Horizon Zero Dawn.**

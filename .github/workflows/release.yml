@@ -23,11 +23,13 @@ jobs:
           python3 -m json.tool data/visuals.json >/dev/null
           python3 -m json.tool data/assets-index.json >/dev/null
           python3 - <<'PY'
-          import json, pathlib, sys
+          import json, pathlib, sys, os
           assets = json.loads(pathlib.Path('data/assets-index.json').read_text())['assets']
           missing = [v['src'] for v in assets if not pathlib.Path(v['src']).is_file()]
-          if len(assets)!=54 or missing:
-              sys.exit(f"54 images attendues : {len(missing)} absent(s) / {len(assets)} déclaré(s). Publication bloquée.")
+          factions = [a for a in assets if a["category"] == "faction"]
+          publish = os.getenv("GITHUB_EVENT_NAME") == "push" and os.getenv("GITHUB_REF") == "refs/heads/main"
+          if len(assets) not in (54, 171) or len(factions) not in (0, 117) or missing or (publish and len(factions)!=117):
+              sys.exit(f"Lot incomplet : {len(factions)}/117 images de factions, {len(missing)} chemin(s) absent(s). Publication bloquée.")
           print("Images présentes :",len(assets))
           PY
       - name: Build Foundry package
