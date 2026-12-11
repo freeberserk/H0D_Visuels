@@ -523,6 +523,1254 @@
           "approved": true
         }
       ]
+    },
+    {
+      "kind": "faction",
+      "key": "artilleur-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-artilleur",
+          "label": "Artilleur",
+          "portrait": "assets/factions/pillards-rouges/artilleur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-artilleur2",
+          "label": "Artilleur2",
+          "portrait": "assets/factions/pillards-rouges/artilleur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "artilleur-solaire",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-artilleur",
+          "label": "artilleur",
+          "portrait": "assets/factions/heritiers-soleil/artilleur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-artilleur2",
+          "label": "artilleur2",
+          "portrait": "assets/factions/heritiers-soleil/artilleur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-artilleur3",
+          "label": "artilleur3",
+          "portrait": "assets/factions/heritiers-soleil/artilleur3.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "artisan-de-la-forge",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-artisan-de-la-forge",
+          "label": "Artisan de la Forge",
+          "portrait": "assets/factions/dent-ambre/artisan-de-la-forge.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "artisan-solaire",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-artisan-solaire",
+          "label": "artisan solaire",
+          "portrait": "assets/factions/heritiers-soleil/artisan-solaire.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-artisan-solaire2",
+          "label": "artisan solaire2",
+          "portrait": "assets/factions/heritiers-soleil/artisan-solaire2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "aspirant-solaire",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-aspirant",
+          "label": "Aspirant",
+          "portrait": "assets/factions/heritiers-soleil/aspirant.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-aspirant2",
+          "label": "Aspirant2",
+          "portrait": "assets/factions/heritiers-soleil/aspirant2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "auxiliaire-restaure",
+      "variants": [
+        {
+          "id": "faction-heliosium-auxiliaire-de-la-convergence",
+          "label": "auxiliaire de la convergence",
+          "portrait": "assets/factions/heliosium/auxiliaire-de-la-convergence.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "briseur-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-briseur",
+          "label": "Briseur",
+          "portrait": "assets/factions/pillards-rouges/briseur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-briseur2",
+          "label": "Briseur2",
+          "portrait": "assets/factions/pillards-rouges/briseur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "bruleur-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-bruleur",
+          "label": "bruleur",
+          "portrait": "assets/factions/pillards-rouges/bruleur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-bruleur2",
+          "label": "bruleur2",
+          "portrait": "assets/factions/pillards-rouges/bruleur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-bruleur3",
+          "label": "bruleur3",
+          "portrait": "assets/factions/pillards-rouges/bruleur3.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "capitaine-solaire",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-capitaine",
+          "label": "capitaine",
+          "portrait": "assets/factions/heritiers-soleil/capitaine.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-capitaine2",
+          "label": "capitaine2",
+          "portrait": "assets/factions/heritiers-soleil/capitaine2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "champion-solaire-archange",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-archange",
+          "label": "archange",
+          "portrait": "assets/factions/heritiers-soleil/archange.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-archange2",
+          "label": "archange2",
+          "portrait": "assets/factions/heritiers-soleil/archange2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-archange3",
+          "label": "archange3",
+          "portrait": "assets/factions/heritiers-soleil/archange3.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "chasseur-de-la-dent",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-chasseur-de-la-dent",
+          "label": "Chasseur de la Dent",
+          "portrait": "assets/factions/dent-ambre/chasseur-de-la-dent.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "chef-bande-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-chef-de-bande",
+          "label": "chef de bande",
+          "portrait": "assets/factions/pillards-rouges/chef-de-bande.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-chef-de-bande2",
+          "label": "chef de bande2",
+          "portrait": "assets/factions/pillards-rouges/chef-de-bande2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "conducteur-ferraille",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-conducteur",
+          "label": "conducteur",
+          "portrait": "assets/factions/pillards-rouges/conducteur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-conducteur2",
+          "label": "conducteur2",
+          "portrait": "assets/factions/pillards-rouges/conducteur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "debusqueur-de-reliques",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-debusqueur",
+          "label": "debusqueur",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/debusqueur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-debusqueur2",
+          "label": "debusqueur2",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/debusqueur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "dompteur-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-dompteur",
+          "label": "dompteur",
+          "portrait": "assets/factions/pillards-rouges/dompteur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-dompteur2",
+          "label": "dompteur2",
+          "portrait": "assets/factions/pillards-rouges/dompteur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "dresseur-de-machines",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-dresseur-de-machines",
+          "label": "Dresseur de Machines",
+          "portrait": "assets/factions/dent-ambre/dresseur-de-machines.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "eclaireur-de-la-dent",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-eclaireur-de-la-dent",
+          "label": "Éclaireur de la Dent",
+          "portrait": "assets/factions/dent-ambre/eclaireur-de-la-dent.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "eclaireur-solaire",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-eclaireur",
+          "label": "eclaireur",
+          "portrait": "assets/factions/heritiers-soleil/eclaireur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-eclaireur2",
+          "label": "eclaireur2",
+          "portrait": "assets/factions/heritiers-soleil/eclaireur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "elu",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v2-radical-elu",
+          "label": "elu",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/elu.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-elu2",
+          "label": "elu2",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/elu2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "elu-de-la-convergence",
+      "variants": [
+        {
+          "id": "faction-heliosium-elu-de-la-convergence",
+          "label": "élu de la convergence",
+          "portrait": "assets/factions/heliosium/elu-de-la-convergence.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "garde-du-bastion",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-garde-du-bastion",
+          "label": "garde du bastion",
+          "portrait": "assets/factions/heritiers-soleil/garde-du-bastion.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-garde-du-bastion2",
+          "label": "garde du bastion2",
+          "portrait": "assets/factions/heritiers-soleil/garde-du-bastion2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "gardien-de-la-dent",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-gardien-de-la-dent",
+          "label": "Gardien de la Dent",
+          "portrait": "assets/factions/dent-ambre/gardien-de-la-dent.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "gardien-des-focus",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-gardien-des-focus",
+          "label": "Gardien des Focus",
+          "portrait": "assets/factions/dent-ambre/gardien-des-focus.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "gardien-du-sanctuaire",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-gardien-du-sanctuaire",
+          "label": "gardien du sanctuaire",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/gardien-du-sanctuaire.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-gardien-du-sanctuaire2",
+          "label": "gardien du sanctuaire2",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/gardien-du-sanctuaire2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "greffe",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v2-radical-greffe",
+          "label": "greffé",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/greffe.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-greffe2",
+          "label": "greffé2",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/greffe2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "ingenieur-des-cellules",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-ingenieur",
+          "label": "ingénieur",
+          "portrait": "assets/factions/heritiers-soleil/ingenieur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-ingenieur2",
+          "label": "ingénieur2",
+          "portrait": "assets/factions/heritiers-soleil/ingenieur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "inquisiteur",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-inquisiteur",
+          "label": "Inquisiteur",
+          "portrait": "assets/factions/culte-renouveau/inquisiteur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-inquisiteur",
+          "label": "inquisiteur",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/inquisiteur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-inquisiteur1",
+          "label": "inquisiteur1",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/inquisiteur1.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-inquisiteur2",
+          "label": "inquisiteur2",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/inquisiteur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-inquisiteur3",
+          "label": "inquisiteur3",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/inquisiteur3.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-inquisiteur4",
+          "label": "inquisiteur4",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/inquisiteur4.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-inquisiteur-armure-ouverte",
+          "label": "inquisiteur_armure ouverte",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/inquisiteur-armure-ouverte.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-inquisiteur-armure-ouverte2",
+          "label": "inquisiteur_armure ouverte2",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/inquisiteur-armure-ouverte2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "inquisiteur-heliosium",
+      "variants": [
+        {
+          "id": "faction-heliosium-inquisiteur-de-la-convergence",
+          "label": "Inquisiteur de la convergence",
+          "portrait": "assets/factions/heliosium/inquisiteur-de-la-convergence.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "intercesseur-des-machines",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-intercesseur",
+          "label": "intercesseur",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/intercesseur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-intercesseur2",
+          "label": "intercesseur2",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/intercesseur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "maitre-darmes-de-la-dent",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-maitre-darmes-de-la-dent",
+          "label": "Maître d’armes de la Dent",
+          "portrait": "assets/factions/dent-ambre/maitre-darmes-de-la-dent.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "maraudeur-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-maraudeur",
+          "label": "Maraudeur",
+          "portrait": "assets/factions/pillards-rouges/maraudeur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-maraudeur2",
+          "label": "Maraudeur2",
+          "portrait": "assets/factions/pillards-rouges/maraudeur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-maraudeur3",
+          "label": "Maraudeur3",
+          "portrait": "assets/factions/pillards-rouges/maraudeur3.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-maraudeur4",
+          "label": "Maraudeur4",
+          "portrait": "assets/factions/pillards-rouges/maraudeur4.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "myrmidon-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-myrmidon",
+          "label": "myrmidon",
+          "portrait": "assets/factions/pillards-rouges/myrmidon.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-myrmidon2",
+          "label": "myrmidon2",
+          "portrait": "assets/factions/pillards-rouges/myrmidon2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "officier-de-convergence",
+      "variants": [
+        {
+          "id": "faction-heliosium-officier-de-la-convergence",
+          "label": "Officier de la convergence",
+          "portrait": "assets/factions/heliosium/officier-de-la-convergence.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "oracle-du-renouveau",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-oracle",
+          "label": "oracle",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/oracle.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "pelerin-du-signe",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-pelerin",
+          "label": "pelerin",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/pelerin.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-pelerin2",
+          "label": "pelerin2",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/pelerin2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "precheur-de-croisade",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v2-radical-precheur-de-croisade",
+          "label": "precheur de croisade",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/precheur-de-croisade.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-precheur-de-croisade2",
+          "label": "precheur de croisade2",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/precheur-de-croisade2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "precheur-du-renouveau",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-precheur",
+          "label": "precheur",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/precheur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-precheur2",
+          "label": "precheur2",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/precheur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "recuperateur-du-clan",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-recuperateur-du-clan",
+          "label": "Récupérateur du Clan",
+          "portrait": "assets/factions/dent-ambre/recuperateur-du-clan.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "roi-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-roi-rouge",
+          "label": "Roi Rouge",
+          "portrait": "assets/factions/pillards-rouges/roi-rouge.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "sang-neuf-rouge",
+      "variants": [
+        {
+          "id": "faction-pillards-rouges-sang-neuf",
+          "label": "Sang-neuf",
+          "portrait": "assets/factions/pillards-rouges/sang-neuf.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-pillards-rouges-sang-neuf2",
+          "label": "Sang-neuf2",
+          "portrait": "assets/factions/pillards-rouges/sang-neuf2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "sentinelle-de-la-dent",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-sentinelle-de-la-dent",
+          "label": "Sentinelle de la Dent",
+          "portrait": "assets/factions/dent-ambre/sentinelle-de-la-dent.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "soigneur-du-clan",
+      "variants": [
+        {
+          "id": "faction-dent-ambre-soigneur-du-clan",
+          "label": "Soigneur du Clan",
+          "portrait": "assets/factions/dent-ambre/soigneur-du-clan.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "soldat-solaire",
+      "variants": [
+        {
+          "id": "faction-heritiers-soleil-soldat",
+          "label": "Soldat",
+          "portrait": "assets/factions/heritiers-soleil/soldat.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-heritiers-soleil-soldat2",
+          "label": "Soldat2",
+          "portrait": "assets/factions/heritiers-soleil/soldat2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "traqueur",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-traqueur",
+          "label": "traqueur",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/traqueur.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v1-non-controle-traqueur2",
+          "label": "traqueur2",
+          "portrait": "assets/factions/culte-renouveau/v1-non-controle/traqueur2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "traqueur-assassin",
+      "variants": [
+        {
+          "id": "faction-culte-renouveau-v2-radical-traqueur-assassin",
+          "label": "traqueur-assassin",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/traqueur-assassin.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        },
+        {
+          "id": "faction-culte-renouveau-v2-radical-traqueur-assassin2",
+          "label": "traqueur-assassin2",
+          "portrait": "assets/factions/culte-renouveau/v2-radical/traqueur-assassin2.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-brok",
+      "variants": [
+        {
+          "id": "conseil-brok-original",
+          "label": "Brok — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/brok.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/brok.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-eron",
+      "variants": [
+        {
+          "id": "conseil-eron-original",
+          "label": "Eron — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/eron.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/eron.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-isha",
+      "variants": [
+        {
+          "id": "conseil-isha-original",
+          "label": "Isha — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/isha.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/isha.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-kael",
+      "variants": [
+        {
+          "id": "conseil-kael-original",
+          "label": "Kael — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/kael.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/kael.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-maela",
+      "variants": [
+        {
+          "id": "conseil-maela-original",
+          "label": "Maela — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/maela.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/maela.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        },
+        {
+          "id": "faction-dent-ambre-conseil-maela-maitresse-des-chasses",
+          "label": "Maela_Maîtresse des Chasses",
+          "portrait": "assets/factions/dent-ambre/conseil/maela-maitresse-des-chasses.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-nerys",
+      "variants": [
+        {
+          "id": "conseil-nerys-original",
+          "label": "Nerys — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/nerys.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/nerys.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-odran",
+      "variants": [
+        {
+          "id": "conseil-odran-original",
+          "label": "Odran — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/odran.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/odran.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-sava",
+      "variants": [
+        {
+          "id": "conseil-sava-original",
+          "label": "Sava — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/sava.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/sava.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-conseil-tarek",
+      "variants": [
+        {
+          "id": "conseil-tarek-original",
+          "label": "Tarek — portrait et token existants",
+          "portrait": "modules/h0d-faction-builder/assets/conseil/portraits/tarek.webp",
+          "token": "modules/h0d-faction-builder/assets/conseil/tokens/tarek.webp",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-elys-10",
+      "variants": [
+        {
+          "id": "faction-interfaces-ia-elys-10",
+          "label": "Elys-10",
+          "portrait": "assets/factions/interfaces-ia/elys-10.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-elys-9",
+      "variants": [
+        {
+          "id": "faction-interfaces-ia-elys-9",
+          "label": "Elys-9",
+          "portrait": "assets/factions/interfaces-ia/elys-9.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-longue-corde-daro",
+      "label": "Daro",
+      "archetypeKey": "garde-de-caravane",
+      "canonicalRole": "Garde de route",
+      "variants": [
+        {
+          "id": "faction-caravanes-libres-longue-corde-8-daro",
+          "label": "Daro",
+          "portrait": "assets/factions/caravanes-libres/longue-corde/8-daro.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-longue-corde-iria",
+      "label": "Iria",
+      "archetypeKey": "messager-caravane",
+      "canonicalRole": "Conteuse",
+      "variants": [
+        {
+          "id": "faction-caravanes-libres-longue-corde-5-iria",
+          "label": "Iria",
+          "portrait": "assets/factions/caravanes-libres/longue-corde/5-iria.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-longue-corde-lio-mains-fines",
+      "label": "Lio Mains-Fines",
+      "archetypeKey": "recuperateur-des-routes",
+      "canonicalRole": "Bricoleuse",
+      "variants": [
+        {
+          "id": "faction-caravanes-libres-longue-corde-3-lio-mains-fines",
+          "label": "Lio Mains-Fines",
+          "portrait": "assets/factions/caravanes-libres/longue-corde/3-lio-mains-fines.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-longue-corde-mara-sable-clair",
+      "label": "Mara Sable-Clair",
+      "archetypeKey": "pisteur-de-caravane",
+      "canonicalRole": "Éclaireuse",
+      "variants": [
+        {
+          "id": "faction-caravanes-libres-longue-corde-2-mara-sable-clair",
+          "label": "Mara Sable-Clair",
+          "portrait": "assets/factions/caravanes-libres/longue-corde/2-mara-sable-clair.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-longue-corde-nali-des-baumes",
+      "label": "Nali des Baumes",
+      "archetypeKey": "medecin-de-convoi",
+      "canonicalRole": "Soigneuse",
+      "variants": [
+        {
+          "id": "faction-caravanes-libres-longue-corde-4-nali-des-baumes",
+          "label": "Nali des Baumes",
+          "portrait": "assets/factions/caravanes-libres/longue-corde/4-nali-des-baumes.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-longue-corde-raska-trois-noeuds",
+      "label": "Raska Trois-Nœuds",
+      "archetypeKey": "capitaine-de-caravane",
+      "canonicalRole": "Cheffe",
+      "variants": [
+        {
+          "id": "faction-caravanes-libres-longue-corde-1-raska-trois-noeuds",
+          "label": "Raska Trois-Nœuds",
+          "portrait": "assets/factions/caravanes-libres/longue-corde/1-raska-trois-noeuds.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-longue-corde-senn",
+      "label": "Senn",
+      "archetypeKey": "negociateur-arme",
+      "canonicalRole": "Marchand",
+      "variants": [
+        {
+          "id": "faction-caravanes-libres-longue-corde-7-senn",
+          "label": "Senn",
+          "portrait": "assets/factions/caravanes-libres/longue-corde/7-senn.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "key": "unique-longue-corde-tovo",
+      "label": "Tovo",
+      "archetypeKey": "conducteur-de-brise-route",
+      "canonicalRole": "Apprenti conducteur",
+      "variants": [
+        {
+          "id": "faction-caravanes-libres-longue-corde-6-tovo",
+          "label": "Tovo",
+          "portrait": "assets/factions/caravanes-libres/longue-corde/6-tovo.webp",
+          "token": "",
+          "presentation": "non_renseigne",
+          "approved": false
+        }
+      ]
     }
   ]
 }

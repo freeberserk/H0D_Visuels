@@ -565,6 +565,1267 @@
       "sourceArchive": "Machine.zip",
       "suggestedKeys": [],
       "status": "unassigned"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-foret",
+      "category": "faction",
+      "label": "biomes foret",
+      "src": "assets/factions/caravanes-libres/references/biomes-foret.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-jungles",
+      "category": "faction",
+      "label": "biomes jungles",
+      "src": "assets/factions/caravanes-libres/references/biomes-jungles.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-montagnes-enneigees",
+      "category": "faction",
+      "label": "biomes montagnes enneigées",
+      "src": "assets/factions/caravanes-libres/references/biomes-montagnes-enneigees.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-montagnes-enneigees2",
+      "category": "faction",
+      "label": "biomes montagnes enneigées2",
+      "src": "assets/factions/caravanes-libres/references/biomes-montagnes-enneigees2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-montagnes-enneigees3",
+      "category": "faction",
+      "label": "biomes montagnes enneigées3",
+      "src": "assets/factions/caravanes-libres/references/biomes-montagnes-enneigees3.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-plaines",
+      "category": "faction",
+      "label": "biomes plaines",
+      "src": "assets/factions/caravanes-libres/references/biomes-plaines.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-sables",
+      "category": "faction",
+      "label": "biomes sables",
+      "src": "assets/factions/caravanes-libres/references/biomes-sables.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-sables2",
+      "category": "faction",
+      "label": "biomes sables2",
+      "src": "assets/factions/caravanes-libres/references/biomes-sables2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-references-biomes-sables3",
+      "category": "faction",
+      "label": "biomes sables3",
+      "src": "assets/factions/caravanes-libres/references/biomes-sables3.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-1-raska-trois-noeuds",
+      "category": "faction",
+      "label": "Raska Trois-Nœuds",
+      "src": "assets/factions/caravanes-libres/longue-corde/1-raska-trois-noeuds.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-longue-corde-raska-trois-noeuds"
+      ],
+      "status": "mapped",
+      "archetypeKey": "capitaine-de-caravane",
+      "canonicalRole": "Cheffe"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-2-mara-sable-clair",
+      "category": "faction",
+      "label": "Mara Sable-Clair",
+      "src": "assets/factions/caravanes-libres/longue-corde/2-mara-sable-clair.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-longue-corde-mara-sable-clair"
+      ],
+      "status": "mapped",
+      "archetypeKey": "pisteur-de-caravane",
+      "canonicalRole": "Éclaireuse"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-3-lio-mains-fines",
+      "category": "faction",
+      "label": "Lio Mains-Fines",
+      "src": "assets/factions/caravanes-libres/longue-corde/3-lio-mains-fines.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-longue-corde-lio-mains-fines"
+      ],
+      "status": "mapped",
+      "archetypeKey": "recuperateur-des-routes",
+      "canonicalRole": "Bricoleuse"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-4-nali-des-baumes",
+      "category": "faction",
+      "label": "Nali des Baumes",
+      "src": "assets/factions/caravanes-libres/longue-corde/4-nali-des-baumes.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-longue-corde-nali-des-baumes"
+      ],
+      "status": "mapped",
+      "archetypeKey": "medecin-de-convoi",
+      "canonicalRole": "Soigneuse"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-5-iria",
+      "category": "faction",
+      "label": "Iria",
+      "src": "assets/factions/caravanes-libres/longue-corde/5-iria.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-longue-corde-iria"
+      ],
+      "status": "mapped",
+      "archetypeKey": "messager-caravane",
+      "canonicalRole": "Conteuse"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-6-tovo",
+      "category": "faction",
+      "label": "Tovo",
+      "src": "assets/factions/caravanes-libres/longue-corde/6-tovo.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-longue-corde-tovo"
+      ],
+      "status": "mapped",
+      "archetypeKey": "conducteur-de-brise-route",
+      "canonicalRole": "Apprenti conducteur"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-7-senn",
+      "category": "faction",
+      "label": "Senn",
+      "src": "assets/factions/caravanes-libres/longue-corde/7-senn.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-longue-corde-senn"
+      ],
+      "status": "mapped",
+      "archetypeKey": "negociateur-arme",
+      "canonicalRole": "Marchand"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-8-daro",
+      "category": "faction",
+      "label": "Daro",
+      "src": "assets/factions/caravanes-libres/longue-corde/8-daro.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-longue-corde-daro"
+      ],
+      "status": "mapped",
+      "archetypeKey": "garde-de-caravane",
+      "canonicalRole": "Garde de route"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-sans-nom-garde1",
+      "category": "faction",
+      "label": "Sans-nom_garde1",
+      "src": "assets/factions/caravanes-libres/longue-corde/sans-nom-garde1.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "unassigned"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-sans-nom-garde2",
+      "category": "faction",
+      "label": "Sans-nom_garde2",
+      "src": "assets/factions/caravanes-libres/longue-corde/sans-nom-garde2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "unassigned"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-sans-nom-eclaireur1",
+      "category": "faction",
+      "label": "Sans-nom_éclaireur1",
+      "src": "assets/factions/caravanes-libres/longue-corde/sans-nom-eclaireur1.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "unassigned"
+    },
+    {
+      "id": "faction-caravanes-libres-longue-corde-sans-nom-eclaireur2",
+      "category": "faction",
+      "label": "Sans-nom_éclaireur2",
+      "src": "assets/factions/caravanes-libres/longue-corde/sans-nom-eclaireur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "unassigned"
+    },
+    {
+      "id": "faction-dent-ambre-artisan-de-la-forge",
+      "category": "faction",
+      "label": "Artisan de la Forge",
+      "src": "assets/factions/dent-ambre/artisan-de-la-forge.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "artisan-de-la-forge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-chasseur-de-la-dent",
+      "category": "faction",
+      "label": "Chasseur de la Dent",
+      "src": "assets/factions/dent-ambre/chasseur-de-la-dent.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "chasseur-de-la-dent"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-conseil-maela-maitresse-des-chasses",
+      "category": "faction",
+      "label": "Maela_Maîtresse des Chasses",
+      "src": "assets/factions/dent-ambre/conseil/maela-maitresse-des-chasses.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-conseil-maela"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-dresseur-de-machines",
+      "category": "faction",
+      "label": "Dresseur de Machines",
+      "src": "assets/factions/dent-ambre/dresseur-de-machines.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "dresseur-de-machines"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-gardien-de-la-dent",
+      "category": "faction",
+      "label": "Gardien de la Dent",
+      "src": "assets/factions/dent-ambre/gardien-de-la-dent.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "gardien-de-la-dent"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-gardien-des-focus",
+      "category": "faction",
+      "label": "Gardien des Focus",
+      "src": "assets/factions/dent-ambre/gardien-des-focus.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "gardien-des-focus"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-maitre-darmes-de-la-dent",
+      "category": "faction",
+      "label": "Maître d’armes de la Dent",
+      "src": "assets/factions/dent-ambre/maitre-darmes-de-la-dent.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "maitre-darmes-de-la-dent"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-recuperateur-du-clan",
+      "category": "faction",
+      "label": "Récupérateur du Clan",
+      "src": "assets/factions/dent-ambre/recuperateur-du-clan.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "recuperateur-du-clan"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-sentinelle-de-la-dent",
+      "category": "faction",
+      "label": "Sentinelle de la Dent",
+      "src": "assets/factions/dent-ambre/sentinelle-de-la-dent.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "sentinelle-de-la-dent"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-soigneur-du-clan",
+      "category": "faction",
+      "label": "Soigneur du Clan",
+      "src": "assets/factions/dent-ambre/soigneur-du-clan.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "soigneur-du-clan"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-dent-ambre-eclaireur-de-la-dent",
+      "category": "faction",
+      "label": "Éclaireur de la Dent",
+      "src": "assets/factions/dent-ambre/eclaireur-de-la-dent.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "eclaireur-de-la-dent"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heliosium-auxiliaire-de-la-convergence",
+      "category": "faction",
+      "label": "auxiliaire de la convergence",
+      "src": "assets/factions/heliosium/auxiliaire-de-la-convergence.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "auxiliaire-restaure"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heliosium-references-batch",
+      "category": "faction",
+      "label": "batch",
+      "src": "assets/factions/heliosium/references/batch.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-heliosium-inquisiteur-de-la-convergence",
+      "category": "faction",
+      "label": "Inquisiteur de la convergence",
+      "src": "assets/factions/heliosium/inquisiteur-de-la-convergence.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur-heliosium"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heliosium-officier-de-la-convergence",
+      "category": "faction",
+      "label": "Officier de la convergence",
+      "src": "assets/factions/heliosium/officier-de-la-convergence.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "officier-de-convergence"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heliosium-elu-de-la-convergence",
+      "category": "faction",
+      "label": "élu de la convergence",
+      "src": "assets/factions/heliosium/elu-de-la-convergence.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "elu-de-la-convergence"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-archange",
+      "category": "faction",
+      "label": "archange",
+      "src": "assets/factions/heritiers-soleil/archange.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "champion-solaire-archange"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-archange2",
+      "category": "faction",
+      "label": "archange2",
+      "src": "assets/factions/heritiers-soleil/archange2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "champion-solaire-archange"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-archange3",
+      "category": "faction",
+      "label": "archange3",
+      "src": "assets/factions/heritiers-soleil/archange3.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "champion-solaire-archange"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-artilleur",
+      "category": "faction",
+      "label": "artilleur",
+      "src": "assets/factions/heritiers-soleil/artilleur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "artilleur-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-artilleur2",
+      "category": "faction",
+      "label": "artilleur2",
+      "src": "assets/factions/heritiers-soleil/artilleur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "artilleur-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-artilleur3",
+      "category": "faction",
+      "label": "artilleur3",
+      "src": "assets/factions/heritiers-soleil/artilleur3.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "artilleur-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-artisan-solaire",
+      "category": "faction",
+      "label": "artisan solaire",
+      "src": "assets/factions/heritiers-soleil/artisan-solaire.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "artisan-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-artisan-solaire2",
+      "category": "faction",
+      "label": "artisan solaire2",
+      "src": "assets/factions/heritiers-soleil/artisan-solaire2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "artisan-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-aspirant",
+      "category": "faction",
+      "label": "Aspirant",
+      "src": "assets/factions/heritiers-soleil/aspirant.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "aspirant-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-aspirant2",
+      "category": "faction",
+      "label": "Aspirant2",
+      "src": "assets/factions/heritiers-soleil/aspirant2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "aspirant-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-capitaine",
+      "category": "faction",
+      "label": "capitaine",
+      "src": "assets/factions/heritiers-soleil/capitaine.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "capitaine-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-capitaine2",
+      "category": "faction",
+      "label": "capitaine2",
+      "src": "assets/factions/heritiers-soleil/capitaine2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "capitaine-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-eclaireur",
+      "category": "faction",
+      "label": "eclaireur",
+      "src": "assets/factions/heritiers-soleil/eclaireur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "eclaireur-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-eclaireur2",
+      "category": "faction",
+      "label": "eclaireur2",
+      "src": "assets/factions/heritiers-soleil/eclaireur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "eclaireur-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-garde-du-bastion",
+      "category": "faction",
+      "label": "garde du bastion",
+      "src": "assets/factions/heritiers-soleil/garde-du-bastion.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "garde-du-bastion"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-garde-du-bastion2",
+      "category": "faction",
+      "label": "garde du bastion2",
+      "src": "assets/factions/heritiers-soleil/garde-du-bastion2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "garde-du-bastion"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-ingenieur",
+      "category": "faction",
+      "label": "ingénieur",
+      "src": "assets/factions/heritiers-soleil/ingenieur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "ingenieur-des-cellules"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-ingenieur2",
+      "category": "faction",
+      "label": "ingénieur2",
+      "src": "assets/factions/heritiers-soleil/ingenieur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "ingenieur-des-cellules"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-soldat",
+      "category": "faction",
+      "label": "Soldat",
+      "src": "assets/factions/heritiers-soleil/soldat.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "soldat-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-heritiers-soleil-soldat2",
+      "category": "faction",
+      "label": "Soldat2",
+      "src": "assets/factions/heritiers-soleil/soldat2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "soldat-solaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-interfaces-ia-elys-10",
+      "category": "faction",
+      "label": "Elys-10",
+      "src": "assets/factions/interfaces-ia/elys-10.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-elys-10"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-interfaces-ia-elys-9",
+      "category": "faction",
+      "label": "Elys-9",
+      "src": "assets/factions/interfaces-ia/elys-9.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "unique-elys-9"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-inquisiteur",
+      "category": "faction",
+      "label": "Inquisiteur",
+      "src": "assets/factions/culte-renouveau/inquisiteur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-debusqueur",
+      "category": "faction",
+      "label": "debusqueur",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/debusqueur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "debusqueur-de-reliques"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-debusqueur2",
+      "category": "faction",
+      "label": "debusqueur2",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/debusqueur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "debusqueur-de-reliques"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-gardien-du-sanctuaire",
+      "category": "faction",
+      "label": "gardien du sanctuaire",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/gardien-du-sanctuaire.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "gardien-du-sanctuaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-gardien-du-sanctuaire2",
+      "category": "faction",
+      "label": "gardien du sanctuaire2",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/gardien-du-sanctuaire2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "gardien-du-sanctuaire"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-intercesseur",
+      "category": "faction",
+      "label": "intercesseur",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/intercesseur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "intercesseur-des-machines"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-intercesseur2",
+      "category": "faction",
+      "label": "intercesseur2",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/intercesseur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "intercesseur-des-machines"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-oracle",
+      "category": "faction",
+      "label": "oracle",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/oracle.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "oracle-du-renouveau"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-pelerin",
+      "category": "faction",
+      "label": "pelerin",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/pelerin.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "pelerin-du-signe"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-pelerin2",
+      "category": "faction",
+      "label": "pelerin2",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/pelerin2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "pelerin-du-signe"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-precheur",
+      "category": "faction",
+      "label": "precheur",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/precheur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "precheur-du-renouveau"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-precheur2",
+      "category": "faction",
+      "label": "precheur2",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/precheur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "precheur-du-renouveau"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-traqueur",
+      "category": "faction",
+      "label": "traqueur",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/traqueur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "traqueur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v1-non-controle-traqueur2",
+      "category": "faction",
+      "label": "traqueur2",
+      "src": "assets/factions/culte-renouveau/v1-non-controle/traqueur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "traqueur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-elu",
+      "category": "faction",
+      "label": "elu",
+      "src": "assets/factions/culte-renouveau/v2-radical/elu.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "elu"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-elu2",
+      "category": "faction",
+      "label": "elu2",
+      "src": "assets/factions/culte-renouveau/v2-radical/elu2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "elu"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-greffe",
+      "category": "faction",
+      "label": "greffé",
+      "src": "assets/factions/culte-renouveau/v2-radical/greffe.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "greffe"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-greffe2",
+      "category": "faction",
+      "label": "greffé2",
+      "src": "assets/factions/culte-renouveau/v2-radical/greffe2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "greffe"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-inquisiteur",
+      "category": "faction",
+      "label": "inquisiteur",
+      "src": "assets/factions/culte-renouveau/v2-radical/inquisiteur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-inquisiteur1",
+      "category": "faction",
+      "label": "inquisiteur1",
+      "src": "assets/factions/culte-renouveau/v2-radical/inquisiteur1.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-inquisiteur2",
+      "category": "faction",
+      "label": "inquisiteur2",
+      "src": "assets/factions/culte-renouveau/v2-radical/inquisiteur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-inquisiteur3",
+      "category": "faction",
+      "label": "inquisiteur3",
+      "src": "assets/factions/culte-renouveau/v2-radical/inquisiteur3.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-inquisiteur4",
+      "category": "faction",
+      "label": "inquisiteur4",
+      "src": "assets/factions/culte-renouveau/v2-radical/inquisiteur4.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-inquisiteur-armure-ouverte",
+      "category": "faction",
+      "label": "inquisiteur_armure ouverte",
+      "src": "assets/factions/culte-renouveau/v2-radical/inquisiteur-armure-ouverte.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-inquisiteur-armure-ouverte2",
+      "category": "faction",
+      "label": "inquisiteur_armure ouverte2",
+      "src": "assets/factions/culte-renouveau/v2-radical/inquisiteur-armure-ouverte2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "inquisiteur"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-precheur-de-croisade",
+      "category": "faction",
+      "label": "precheur de croisade",
+      "src": "assets/factions/culte-renouveau/v2-radical/precheur-de-croisade.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "precheur-de-croisade"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-precheur-de-croisade2",
+      "category": "faction",
+      "label": "precheur de croisade2",
+      "src": "assets/factions/culte-renouveau/v2-radical/precheur-de-croisade2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "precheur-de-croisade"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-traqueur-assassin",
+      "category": "faction",
+      "label": "traqueur-assassin",
+      "src": "assets/factions/culte-renouveau/v2-radical/traqueur-assassin.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "traqueur-assassin"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-v2-radical-traqueur-assassin2",
+      "category": "faction",
+      "label": "traqueur-assassin2",
+      "src": "assets/factions/culte-renouveau/v2-radical/traqueur-assassin2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "traqueur-assassin"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-culte-renouveau-references-a-decouper",
+      "category": "faction",
+      "label": "à découper",
+      "src": "assets/factions/culte-renouveau/references/a-decouper.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-culte-renouveau-references-a-decouper2",
+      "category": "faction",
+      "label": "à découper2",
+      "src": "assets/factions/culte-renouveau/references/a-decouper2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-pillards-rouges-artilleur",
+      "category": "faction",
+      "label": "Artilleur",
+      "src": "assets/factions/pillards-rouges/artilleur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "artilleur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-artilleur2",
+      "category": "faction",
+      "label": "Artilleur2",
+      "src": "assets/factions/pillards-rouges/artilleur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "artilleur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-briseur",
+      "category": "faction",
+      "label": "Briseur",
+      "src": "assets/factions/pillards-rouges/briseur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "briseur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-briseur2",
+      "category": "faction",
+      "label": "Briseur2",
+      "src": "assets/factions/pillards-rouges/briseur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "briseur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-bruleur",
+      "category": "faction",
+      "label": "bruleur",
+      "src": "assets/factions/pillards-rouges/bruleur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "bruleur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-bruleur2",
+      "category": "faction",
+      "label": "bruleur2",
+      "src": "assets/factions/pillards-rouges/bruleur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "bruleur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-bruleur3",
+      "category": "faction",
+      "label": "bruleur3",
+      "src": "assets/factions/pillards-rouges/bruleur3.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "bruleur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-chef-de-bande",
+      "category": "faction",
+      "label": "chef de bande",
+      "src": "assets/factions/pillards-rouges/chef-de-bande.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "chef-bande-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-chef-de-bande2",
+      "category": "faction",
+      "label": "chef de bande2",
+      "src": "assets/factions/pillards-rouges/chef-de-bande2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "chef-bande-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-conducteur",
+      "category": "faction",
+      "label": "conducteur",
+      "src": "assets/factions/pillards-rouges/conducteur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "conducteur-ferraille"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-conducteur2",
+      "category": "faction",
+      "label": "conducteur2",
+      "src": "assets/factions/pillards-rouges/conducteur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "conducteur-ferraille"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-dompteur",
+      "category": "faction",
+      "label": "dompteur",
+      "src": "assets/factions/pillards-rouges/dompteur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "dompteur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-dompteur2",
+      "category": "faction",
+      "label": "dompteur2",
+      "src": "assets/factions/pillards-rouges/dompteur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "dompteur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-maraudeur",
+      "category": "faction",
+      "label": "Maraudeur",
+      "src": "assets/factions/pillards-rouges/maraudeur.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "maraudeur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-maraudeur2",
+      "category": "faction",
+      "label": "Maraudeur2",
+      "src": "assets/factions/pillards-rouges/maraudeur2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "maraudeur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-maraudeur3",
+      "category": "faction",
+      "label": "Maraudeur3",
+      "src": "assets/factions/pillards-rouges/maraudeur3.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "maraudeur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-maraudeur4",
+      "category": "faction",
+      "label": "Maraudeur4",
+      "src": "assets/factions/pillards-rouges/maraudeur4.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "maraudeur-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-myrmidon",
+      "category": "faction",
+      "label": "myrmidon",
+      "src": "assets/factions/pillards-rouges/myrmidon.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "myrmidon-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-myrmidon2",
+      "category": "faction",
+      "label": "myrmidon2",
+      "src": "assets/factions/pillards-rouges/myrmidon2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "myrmidon-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-roi-rouge",
+      "category": "faction",
+      "label": "Roi Rouge",
+      "src": "assets/factions/pillards-rouges/roi-rouge.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "roi-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-sang-neuf",
+      "category": "faction",
+      "label": "Sang-neuf",
+      "src": "assets/factions/pillards-rouges/sang-neuf.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "sang-neuf-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-pillards-rouges-sang-neuf2",
+      "category": "faction",
+      "label": "Sang-neuf2",
+      "src": "assets/factions/pillards-rouges/sang-neuf2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [
+        "sang-neuf-rouge"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "faction-references-references-test-faction1",
+      "category": "faction",
+      "label": "test faction1",
+      "src": "assets/factions/references/references/test-faction1.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-references-references-test-faction2",
+      "category": "faction",
+      "label": "test faction2",
+      "src": "assets/factions/references/references/test-faction2.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-references-references-test-faction3",
+      "category": "faction",
+      "label": "test faction3",
+      "src": "assets/factions/references/references/test-faction3.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-references-references-test-faction4",
+      "category": "faction",
+      "label": "test faction4",
+      "src": "assets/factions/references/references/test-faction4.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
+    },
+    {
+      "id": "faction-references-references-test-faction5",
+      "category": "faction",
+      "label": "test faction5",
+      "src": "assets/factions/references/references/test-faction5.webp",
+      "sourceArchive": "faction(2).zip",
+      "suggestedKeys": [],
+      "status": "reference"
     }
   ]
 }
