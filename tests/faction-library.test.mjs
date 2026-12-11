@@ -21,12 +21,12 @@ test("lot Factions complet ou non encore importé (aucun lot partiel)",()=>{
  if(!assets.length){assert.equal(profiles.length,0);return;}
  assert.equal(assets.length,117);
  assert.equal(assets.filter(a=>a.status==="reference").length,17);
- assert.equal(assets.filter(a=>a.status==="unassigned").length,12);
- assert.equal(assets.filter(a=>a.status==="mapped").length,88);
- assert.equal(profiles.length,56);
+ assert.equal(assets.filter(a=>a.status==="unassigned").length,4);
+ assert.equal(assets.filter(a=>a.status==="mapped").length,96);
+ assert.equal(profiles.length,64);
  const variants=profiles.flatMap(e=>e.variants.map(v=>({...v,key:e.key})));
  assert.equal(variants.filter(v=>v.approved).length,85);
- assert.equal(variants.filter(v=>v.key.startsWith("unique-")).length,12);
+ assert.equal(variants.filter(v=>v.key.startsWith("unique-")).length,20);
  const src=new Set(assets.map(a=>a.src));
  assert.equal(src.size,117);
  for(const a of assets){
@@ -36,4 +36,11 @@ test("lot Factions complet ou non encore importé (aucun lot partiel)",()=>{
  }
  for(const v of variants)if(v.key.startsWith("unique-"))assert.equal(v.approved,false);
  assert.ok(profiles.find(e=>e.key==="auxiliaire-restaure"));
+ const expected={"raska-trois-noeuds":"capitaine-de-caravane","mara-sable-clair":"pisteur-de-caravane","lio-mains-fines":"recuperateur-des-routes","nali-des-baumes":"medecin-de-convoi","iria":"messager-caravane","tovo":"conducteur-de-brise-route","senn":"negociateur-arme","daro":"garde-de-caravane"};
+ for(const [name,archetype] of Object.entries(expected)){
+  const p=profiles.find(e=>e.key==="unique-longue-corde-"+name);
+  assert.ok(p,name);assert.equal(p.archetypeKey,archetype);assert.equal(p.variants.length,1);assert.equal(p.variants[0].approved,false);
+  assert.ok(!canAttachVisualAsset(assets.find(a=>a.src===p.variants[0].portrait),archetype));
+ }
+ assert.equal(variants.length,105);
 });
