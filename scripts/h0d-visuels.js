@@ -1,4 +1,4 @@
-import {CATEGORIES,PRESENTATIONS,groupId,cleanVariant,selectVariant,assetUrl,mergeRegistry} from "./h0d-visual-core.mjs";
+import {CATEGORIES,PRESENTATIONS,groupId,cleanVariant,selectVariant,assetUrl,mergeRegistry,canAttachVisualAsset} from "./h0d-visual-core.mjs";
 
 const MODULE_ID="h0d-visuels";
 const DEFAULT_PATH="modules/h0d-visuels/data/visuals.json";
@@ -50,6 +50,7 @@ function chooseBalancedCounts(kind,key,list){
 function pickForBuilder({kind,key,mode="random",variantId=null}={}){
   let id;
   try{id=groupId(kind,key);}catch{return null;}
+  if(kind==="faction"&&String(key).startsWith("unique-")&&mode!=="manual")return null;
   const choices=getChoices(kind,key);
   const choice=selectVariant(choices,{
     mode,variantId,
@@ -90,7 +91,7 @@ async function addVariant(kind,key,record){
 function status(){
   const records=completeRegistry();
   return {
-    version:"0.2.2",ready:initialized,
+    version:"0.2.3",ready:initialized,
     assets:assets.length,
     groups:Object.keys(records).length,
     variants:Object.values(records).reduce((n,x)=>n+x.length,0),
@@ -170,6 +171,8 @@ async function manageVariants(kind,key){
 }
 function actorIdentity(actor){
   if(!actor?.getFlag)return null;
+  const councilKey=actor.getFlag("h0d-faction-builder","councilKey");
+  if(typeof councilKey==="string"&&councilKey)return {kind:"faction",key:"unique-conseil-"+councilKey};
   const sources=[
     ["faction","h0d-faction-builder","archetypeKey"],
     ["creature","h0d-creature-builder","creatureKey"],
@@ -243,6 +246,11 @@ function providerKeys(){
       kind,key,label:def?.label||def?.name||key
     });
   }
+  const council=game.h0dFactionBuilder?.council?.entries;
+  if(council instanceof Map)for(const [key,def] of council){
+    const id="unique-conseil-"+key;
+    found.set("faction::"+id,{kind:"faction",key:id,label:(def?.name||key)+" — Conseil (unique)"});
+  }
   try {
     for(const def of game.h0dCatalogue?.getDefinitions?.()||[])
       found.set("equipment::"+def.key,{kind:"equipment",key:def.key,label:def.name||def.key});
@@ -250,7 +258,7 @@ function providerKeys(){
   for(const id of Object.keys(completeRegistry())){
     const n=id.indexOf("::");if(n<0)continue;
     const kind=id.slice(0,n),key=id.slice(n+2);
-    if(CATEGORIES.includes(kind)&&!found.has(id))found.set(id,{kind,key,label:key});
+    if(CATEGORIES.includes(kind)&&!found.has(id))found.set(id,{kind,key,label:kind==="faction"&&key.startsWith("unique-")?key.replace(/^unique-conseil-/,"Conseil — ").replace(/^unique-/,"Unique — "):key});
   }
   return [...found.values()].sort((a,b)=>a.label.localeCompare(b.label,"fr"));
 }
@@ -258,12 +266,12 @@ function providerKeys(){
 function visualGalleryCard(entry,isAsset=false){
  const src=isAsset?entry.src:entry.portrait||entry.token;
  const title=entry.label||entry.id;
- const subtitle=isAsset?(entry.status==="mapped"?"Correspondance connue":"À classer"):(entry.approved?"Approuvée":"À approuver");
+ const subtitle=isAsset?(entry.status==="reference"?"Référence artistique — non attribuable":entry.status==="mapped"?"Correspondance connue":"À classer"):(entry.approved?"Approuvée":"À approuver");
  const url=src?visualUrl(src):null;
  return '<article class="h0dv-card"><div class="h0dv-illustration">'+
   (url?'<img loading="lazy" src="'+esc(url)+'" alt="'+esc(title)+'">':'<span class="h0dv-no-image">Aucune image</span>')+
   '</div><label>'+esc(title)+'</label><small>'+esc(subtitle)+'</small>'+
-  (isAsset?'<button type="button" data-attach="'+esc(entry.id)+'">Associer au profil</button>':"")+
+  (isAsset&&entry.status!=="reference"?'<button type="button" data-attach="'+esc(entry.id)+'">Associer au profil</button>':"")+
   '</article>';
 }
 
@@ -286,7 +294,7 @@ function open(){
   '<button class="h0dv-primary" data-edit disabled>Gérer les variantes</button></div>'+
   '<div class="h0dv-grid" data-variants></div><hr class="h0dv-hr">'+
   '<div class="h0dv-section-title"><div><h3>Galerie des images</h3><small>Images identifiées et images à classer</small></div>'+
-  '<select data-assets-filter><option value="all">Toutes</option><option value="unassigned">À classer</option><option value="mapped">Identifiées</option></select></div>'+
+  '<select data-assets-filter><option value="all">Toutes</option><option value="unassigned">À classer</option><option value="mapped">Identifiées</option><option value="reference">Références artistiques</option></select></div>'+
   '<p class="h0dv-gallery-note">Sélectionne un profil, puis clique sur « Associer au profil ». Une image ajoutée manuellement ne devient pas approuvée sans ta validation.</p>'+
   '<div class="h0dv-grid" data-assets></div><p class="h0dv-status" data-feedback role="status"></p>'+
   '</main></div></section>';
@@ -344,6 +352,7 @@ function open(){
         const item=assets.find(a=>a.id===button.dataset.attach);
         const feedback=$("[data-feedback]");
         if(!item||!state.profile){feedback.textContent="Sélectionne un profil avant d'associer une image.";return;}
+        if(!canAttachVisualAsset(item,state.profile)){feedback.textContent="Image de référence ou visuel unique réservé à son profil.";return;}
         const current=getChoices(state.kind,state.profile);
         if(current.some(v=>v.portrait===item.src||v.token===item.src)){
           feedback.textContent="Cette image est déjà associée au profil.";return;
@@ -397,5 +406,5 @@ Hooks.once("ready",async()=>{
     console.warn("H0D Visuels | registre embarqué indisponible, entrées MJ conservées",err);
   }
   initialized=true;
-  console.info("H0D Visuels | v0.2.2 prêt ; "+status().variants+" variante(s).");
+  console.info("H0D Visuels | v0.2.3 prêt ; "+status().variants+" variante(s).");
 });

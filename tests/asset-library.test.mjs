@@ -6,21 +6,23 @@ const index=read("data/assets-index.json");
 const visuals=read("data/visuals.json");
 test("inventaire des archives et couverture des références",()=>{
  assert.equal(index.format,"H0D_VISUAL_ASSETS");
- assert.equal(index.assets.length,54);
- assert.equal(new Set(index.assets.map(a=>a.id)).size,54);
+ assert.equal(index.assets.filter(a=>a.category!=="faction").length,54);
+ assert.equal(new Set(index.assets.map(a=>a.id)).size,index.assets.length);
  assert.equal(index.assets.filter(a=>a.category==="machine").length,29);
  assert.equal(index.assets.filter(a=>a.category==="creature").length,13);
  assert.equal(index.assets.filter(a=>a.category==="component").length,12);
- assert.equal(index.assets.filter(a=>a.status==="unassigned").length,16);
- assert.equal(visuals.entries.length,35);
+ assert.equal(index.assets.filter(a=>a.category!=="faction"&&a.status==="unassigned").length,16);
+ assert.equal(visuals.entries.filter(e=>e.kind!=="faction").length,35);
 });
 test("les illustrations rattachées à des profils utilisent exclusivement des chemins présents dans l'index",()=>{
  const src=new Set(index.assets.map(a=>a.src));
  for(const entry of visuals.entries){
-   assert.ok(["machine","creature"].includes(entry.kind));
+   assert.ok(["machine","creature","faction"].includes(entry.kind));
    for(const v of entry.variants){
-     assert.ok(src.has(v.portrait),entry.key+" : "+v.portrait);
-     if(v.token)assert.ok(src.has(v.token),entry.key+" : "+v.token);
+     const council=entry.kind==="faction"&&entry.key.startsWith("unique-conseil-");
+     const key=entry.key.replace(/^unique-conseil-/,"");
+     assert.ok(src.has(v.portrait)||(council&&v.portrait==="modules/h0d-faction-builder/assets/conseil/portraits/"+key+".webp"),entry.key+" : "+v.portrait);
+     if(v.token)assert.ok(src.has(v.token)||(council&&v.token==="modules/h0d-faction-builder/assets/conseil/tokens/"+key+".webp"),entry.key+" : "+v.token);
      assert.equal(v.presentation,"non_renseigne");
    }
  }

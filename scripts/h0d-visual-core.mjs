@@ -27,6 +27,12 @@ export function cleanVariant(record){
     approved:v.approved===true
   };
 }
+// Les planches de référence ne sont jamais des variantes ; les visuels uniques restent dans leur profil.
+export function canAttachVisualAsset(asset,key){
+ if(!asset||!key||asset.status==="reference")return false;
+ const unique=(asset.suggestedKeys||[]).filter(k=>k.startsWith("unique-"));
+ return !unique.length||unique.includes(key);
+}
 export function selectVariant(list,{mode="random",variantId=null,counts={},lastId=null,random=Math.random}={}){
   const all=Array.isArray(list)?list:[];
   if(mode==="none")return null;
