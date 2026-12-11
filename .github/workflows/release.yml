@@ -23,12 +23,11 @@ jobs:
           python3 -m json.tool data/visuals.json >/dev/null
           python3 -m json.tool data/assets-index.json >/dev/null
           python3 - <<'PY'
-          import json, pathlib, sys, os
+          import json, pathlib, sys
           assets = json.loads(pathlib.Path('data/assets-index.json').read_text())['assets']
           missing = [v['src'] for v in assets if not pathlib.Path(v['src']).is_file()]
           factions = [a for a in assets if a["category"] == "faction"]
-          publish = os.getenv("GITHUB_EVENT_NAME") == "push" and os.getenv("GITHUB_REF") == "refs/heads/main"
-          if len(assets) not in (54, 171) or len(factions) not in (0, 117) or missing or (publish and len(factions)!=117):
+          if len(assets) != 171 or len(factions) != 117 or missing:
               sys.exit(f"Lot incomplet : {len(factions)}/117 images de factions, {len(missing)} chemin(s) absent(s). Publication bloquée.")
           print("Images présentes :",len(assets))
           PY
