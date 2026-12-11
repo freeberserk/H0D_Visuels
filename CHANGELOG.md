@@ -1,7 +1,7 @@
 ## 0.2.3 — Candidat : bibliothèque Factions
 
 - Correctif de défilement, filtre références artistiques, profils uniques manuels.
-- Préparation de l'import du lot Factions (117 images), sans découpage ni association des PNJ Longue Corde.
+- Préparation de l'import du lot Factions (117 images), sans découpage ; huit PNJ Longue Corde classés comme profils uniques avec leurs archétypes de rattachement ; quatre images anonymes restent à classer.
 - Import binaire et validation réelle BAC requis avant publication.
 
 # Journal des versions
