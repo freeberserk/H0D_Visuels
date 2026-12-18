@@ -11,8 +11,8 @@ test("inventaire des archives et couverture des références",()=>{
  assert.equal(index.assets.filter(a=>a.category==="machine").length,29);
  assert.equal(index.assets.filter(a=>a.category==="creature").length,13);
  assert.equal(index.assets.filter(a=>a.category==="component").length,12);
- assert.equal(index.assets.filter(a=>a.category!=="faction"&&a.status==="unassigned").length,16);
- assert.equal(visuals.entries.filter(e=>e.kind!=="faction").length,35);
+ assert.equal(index.assets.filter(a=>a.category!=="faction"&&a.status==="unassigned").length,15);
+ assert.equal(visuals.entries.filter(e=>e.kind!=="faction").length,36);
 });
 test("les illustrations rattachées à des profils utilisent exclusivement des chemins présents dans l'index",()=>{
  const src=new Set(index.assets.map(a=>a.src));
@@ -76,10 +76,11 @@ test("associations de faune validées par le MJ, sans assimilation aux mutations
   assert.equal(index.assets.find(a=>a.src==="assets/faune/"+name).status,"unassigned");
 });
 
-test("lot Machines : les deux images approuvées pointent vers les bons profils",()=>{
+test("lot Machines : les images approuvées pointent vers les bons profils",()=>{
  const mappings=[
   ["assets/machines/elysium/wolverine-elysium.webp","glouton-elys"],
-  ["assets/machines/ravager.webp","ravager-young"]
+  ["assets/machines/ravager.webp","ravager-young"],
+  ["assets/machines/elysium/dent-de-scie-elysium.webp","sawtooth-mi-blanche"]
  ];
  for(const [src,key] of mappings){
    const asset=index.assets.find(x=>x.src===src);
@@ -98,8 +99,8 @@ test("lot Machines : les deux images approuvées pointent vers les bons profils"
  assert.equal(existing.variants.length,1);
  assert.equal(existing.variants[0].portrait,"assets/machines/ravager-sauvage.webp");
 });
-test("les deux machines ELYSIUM sans profil restent accessibles mais non associées",()=>{
- for(const file of ["dent-de-scie-elysium.webp","faucheur-elysium.webp"]){
+test("le Faucheur ELYSIUM sans profil reste accessible mais non associé",()=>{
+ for(const file of ["faucheur-elysium.webp"]){
    const src="assets/machines/elysium/"+file;
    const asset=index.assets.find(x=>x.src===src);
    assert.ok(asset,src);
@@ -108,3 +109,4 @@ test("les deux machines ELYSIUM sans profil restent accessibles mais non associ�
    assert.equal(visuals.entries.some(e=>e.kind==="machine"&&e.variants.some(v=>v.portrait===src||v.token===src)),false);
  }
 });
+

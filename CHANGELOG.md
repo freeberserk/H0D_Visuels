@@ -1,3 +1,8 @@
+## 0.2.4 — Dent de Scie mi-blanche
+
+- Visuel `assets/machines/elysium/dent-de-scie-elysium.webp` actualisé avec le WebP fourni par le MJ ; association portrait et token à `sawtooth-mi-blanche` uniquement.
+- La Dent de Scie sauvage et le Faucheur ELYSIUM restent inchangés ; aucune migration automatique des Actors existants.
+
 ## 0.2.3 — Bibliothèque Factions
 
 - Correctif de défilement, filtre références artistiques, profils uniques manuels.
@@ -35,3 +40,4 @@
 - Interface MJ pour l'ajout de chemins de portraits et tokens, ainsi qu'un sélecteur pour les fiches de personnages déjà créées.
 - Aucun portrait, token ou fichier privé intégré à cette première version.
 - Aucune migration automatique des fiches ou tokens présents dans les scènes.
+

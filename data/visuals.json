@@ -278,6 +278,20 @@
     },
     {
       "kind": "machine",
+      "key": "sawtooth-mi-blanche",
+      "variants": [
+        {
+          "id": "assets-machines-elysium-dent-de-scie-elysium",
+          "label": "Dent de Scie mi-blanche",
+          "portrait": "assets/machines/elysium/dent-de-scie-elysium.webp",
+          "token": "assets/machines/elysium/dent-de-scie-elysium.webp",
+          "presentation": "non_renseigne",
+          "approved": true
+        }
+      ]
+    },
+    {
+      "kind": "machine",
       "key": "sawtooth-wild",
       "variants": [
         {

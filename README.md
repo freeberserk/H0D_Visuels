@@ -1,3 +1,7 @@
+## v0.2.4 — Dent de Scie mi-blanche
+
+Portrait/token associé à `sawtooth-mi-blanche` (Machine Builder 0.14.1). Le visuel remplace le précédent fichier de la même illustration, aucun autre profil n’est modifié.
+
 ## v0.2.3 — Factions et bibliothèque (lot importé, validation BAC requise)
 
 - Défilement indépendant des deux colonnes de la bibliothèque ; validation dans Foundry requise.
@@ -11,13 +15,13 @@
 
 **Bibliothèque visuelle commune pour les modules Foundry VTT de la campagne JDR Horizon Zero Dawn.**
 
-> **Version 0.2.3.** Bibliothèque illustrée, 171 images WebP intégrées au module. Les images ont été importées dans `assets/` et font partie du ZIP Foundry.
+> **Version 0.2.4.** Bibliothèque illustrée, 171 images WebP intégrées au module. Les images ont été importées dans `assets/` et font partie du ZIP Foundry.
 
 ## Lot Machines — 0.2.2
 
 - `wolverine-elysium.webp` → `glouton-elys` (Glouton ELYS).
 - `ravager.webp` → `ravager-young` (Ravageur jeune / affaibli).
-- `dent-de-scie-elysium.webp` et `faucheur-elysium.webp` restent disponibles dans la bibliothèque, sans association automatique, jusqu'à la création de leurs profils propres dans Machine Builder.
+- `dent-de-scie-elysium.webp` → `sawtooth-mi-blanche` (depuis 0.2.4). `faucheur-elysium.webp` reste sans association automatique.
 - Les six images du dossier `assets/machines/elysium/` sont physiquement présentes dans le module.
 - Le statut `unassigned` ne supprime pas l'image : il indique uniquement l'absence de correspondance validée.
 
@@ -159,3 +163,4 @@ Ces trois PR seront testées puis publiées séparément après validation du mo
 ---
 
 *Module indépendant de la campagne JDR Horizon Zero Dawn.*
+

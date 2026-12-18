@@ -150,11 +150,13 @@
     {
       "id": "machine-elysium-dent-de-scie-elysium",
       "category": "machine",
-      "label": "dent de scie elysium",
+      "label": "Dent de Scie mi-blanche",
       "src": "assets/machines/elysium/dent-de-scie-elysium.webp",
       "sourceArchive": "Machine.zip",
-      "suggestedKeys": [],
-      "status": "unassigned"
+      "suggestedKeys": [
+        "sawtooth-mi-blanche"
+      ],
+      "status": "mapped"
     },
     {
       "id": "machine-elysium-faucheur-elysium",
